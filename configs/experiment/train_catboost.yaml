@@ -1,0 +1,5 @@
+defaults:
+  - override /model: catboost
+  - _self_
+stage: train_aggregator
+aggregator: catboost

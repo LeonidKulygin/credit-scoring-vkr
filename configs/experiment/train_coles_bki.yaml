@@ -1,0 +1,10 @@
+defaults:
+  - override /model: coles
+  - _self_
+stage: train_coles
+model:
+  source: bki
+  projection_dim: 256
+train:
+  max_epochs: 5
+  batch_size: 256

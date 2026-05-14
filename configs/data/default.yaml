@@ -1,0 +1,74 @@
+root: .
+raw_dir: data/raw
+processed_dir: data/processed
+embeddings_dir: data/embeddings
+splits_dir: data/splits
+synthetic_if_missing: true
+synthetic_n_clients: 3000
+synthetic_default_rate: 0.1
+
+columns:
+  client_id: client_id
+  score_date: score_date
+  target: default_12m_90dpd
+  split: split
+
+splits:
+  train_until: "2024-08-31"
+  valid_until: "2024-11-30"
+  oot_from: "2024-12-01"
+
+sources:
+  account:
+    raw_path: data/raw/account.parquet
+    processed_path: data/processed/account/events.parquet
+    time_col: value_day
+    max_seq_len: 550
+    embedding_dim: 128
+    numeric_cols:
+      - amount
+      - description_len
+      - day_of_week
+      - week_of_year
+      - send_flag
+    categorical_cols:
+      - operation_kind
+      - currency
+  card:
+    raw_path: data/raw/card.parquet
+    processed_path: data/processed/card/events.parquet
+    time_col: timestamp
+    max_seq_len: 750
+    embedding_dim: 64
+    numeric_cols:
+      - amount
+      - hour
+      - day_of_week
+      - income_flag
+      - ecom_flag
+    categorical_cols:
+      - operation_type
+      - mcc_group
+      - country
+      - city
+      - payment_system
+  bki:
+    raw_path: data/raw/bki.parquet
+    processed_path: data/processed/bki/events.parquet
+    time_col: open_date
+    max_seq_len: 50
+    embedding_dim: 256
+    numeric_cols:
+      - loan_amount
+      - credit_limit
+      - current_balance
+      - payment_amount
+      - current_bucket
+      - max_dpd_24m
+      - cnt_30p
+      - cnt_60p
+      - cnt_90p
+      - clean_month_share
+    categorical_cols:
+      - product_type
+      - status

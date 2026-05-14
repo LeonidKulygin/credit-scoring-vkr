@@ -1,0 +1,6 @@
+stage: extract_embeddings
+sources:
+  - account
+  - card
+  - bki
+prefer_coles: true

@@ -1,0 +1,14 @@
+batch_size: 256
+num_workers: 0
+max_epochs: 5
+lr: 0.0002
+weight_decay: 0.01
+warmup_ratio: 0.03
+gradient_clip_val: 1.0
+precision: 32
+accelerator: auto
+devices: 1
+log_every_n_steps: 20
+fast_dev_run: false
+monitor: val_gini
+monitor_mode: max

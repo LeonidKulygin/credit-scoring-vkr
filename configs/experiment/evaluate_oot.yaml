@@ -1,0 +1,6 @@
+stage: evaluate
+split: oot
+model_path: artifacts/models/tabm_ple.ckpt
+model_type: tabm_ple
+predictions_path: artifacts/predictions/oot_predictions.parquet
+metrics_path: artifacts/metrics/evaluation.json

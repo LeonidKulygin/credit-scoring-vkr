@@ -1,0 +1,14 @@
+defaults:
+  - override /model: source_transformer
+  - _self_
+stage: train_source
+model:
+  source: account
+  sequence_encoder:
+    type: transformer
+    d_model: 128
+  head:
+    embedding_dim: 128
+train:
+  max_epochs: 5
+  batch_size: 256

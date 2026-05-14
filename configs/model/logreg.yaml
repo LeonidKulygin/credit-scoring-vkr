@@ -1,0 +1,6 @@
+kind: tabular
+type: logreg
+max_iter: 1000
+class_weight: balanced
+solver: lbfgs
+C: 1.0

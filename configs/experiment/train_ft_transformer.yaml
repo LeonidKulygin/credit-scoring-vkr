@@ -1,0 +1,8 @@
+defaults:
+  - override /model: ft_transformer
+  - _self_
+stage: train_aggregator
+aggregator: ft_transformer
+train:
+  max_epochs: 10
+  batch_size: 1024

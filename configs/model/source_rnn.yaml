@@ -1,0 +1,19 @@
+kind: source
+source: account
+sequence_encoder:
+  type: bigru
+  input_dim: 128
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.1
+  bidirectional: true
+pooling:
+  type: gated
+  d_attn: 128
+head:
+  hidden_dim: 256
+  embedding_dim: 128
+source_dropout: 0.0
+feature_dropout: 0.1
+loss:
+  pos_weight: null

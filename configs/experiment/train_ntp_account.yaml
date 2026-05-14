@@ -1,0 +1,9 @@
+defaults:
+  - override /model: ntp
+  - _self_
+stage: train_ntp
+model:
+  source: account
+train:
+  max_epochs: 5
+  batch_size: 256

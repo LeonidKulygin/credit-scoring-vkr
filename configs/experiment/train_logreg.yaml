@@ -1,0 +1,5 @@
+defaults:
+  - override /model: logreg
+  - _self_
+stage: train_aggregator
+aggregator: logreg

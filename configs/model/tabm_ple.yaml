@@ -1,0 +1,21 @@
+kind: tabular
+type: tabm_ple
+input_dim: 448
+n_classes: 1
+tabm:
+  arch_type: tabm
+  k: 32
+  n_blocks: 3
+  d_block: 512
+  dropout: 0.1
+ple:
+  n_bins: 48
+  d_embedding: 12
+  activation: false
+  version: B
+  tree_bins: true
+  min_samples_leaf: 64
+  min_impurity_decrease: 0.0001
+optimizer:
+  lr: 0.002
+  weight_decay: 0.0003

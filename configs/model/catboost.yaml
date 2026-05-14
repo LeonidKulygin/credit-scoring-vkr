@@ -1,0 +1,13 @@
+kind: tabular
+type: catboost
+iterations: 1000
+learning_rate: 0.03
+depth: 6
+loss_function: Logloss
+eval_metric: AUC
+auto_class_weights: Balanced
+random_seed: 42
+allow_writing_files: false
+od_type: Iter
+od_wait: 100
+verbose: 100

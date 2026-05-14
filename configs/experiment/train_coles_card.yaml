@@ -1,0 +1,10 @@
+defaults:
+  - override /model: coles
+  - _self_
+stage: train_coles
+model:
+  source: card
+  projection_dim: 64
+train:
+  max_epochs: 5
+  batch_size: 256

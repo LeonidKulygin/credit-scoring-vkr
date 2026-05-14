@@ -1,0 +1,15 @@
+defaults:
+  - override /model: source_rnn
+  - _self_
+stage: train_source
+model:
+  source: card
+  sequence_encoder:
+    type: bigru
+    hidden_dim: 96
+    bidirectional: true
+  head:
+    embedding_dim: 64
+train:
+  max_epochs: 5
+  batch_size: 256

@@ -1,0 +1,11 @@
+defaults:
+  - data: default
+  - model: source_transformer
+  - train: default
+  - experiment: null
+  - _self_
+
+project_name: credit-scoring-vkr
+seed: 42
+stage: prepare_data
+artifacts_dir: artifacts

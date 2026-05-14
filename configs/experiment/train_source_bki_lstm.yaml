@@ -1,0 +1,15 @@
+defaults:
+  - override /model: source_rnn
+  - _self_
+stage: train_source
+model:
+  source: bki
+  sequence_encoder:
+    type: bilstm
+    hidden_dim: 128
+    bidirectional: true
+  head:
+    embedding_dim: 256
+train:
+  max_epochs: 5
+  batch_size: 256
